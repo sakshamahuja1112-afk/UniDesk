@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sakshamahuja1112-afk.github.io/UniDesk/sitemap.xml
